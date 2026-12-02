@@ -465,5 +465,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Buyers Will Ask for These Repairs After Inspection. Fix These First.",
+    "slug": "repairs-buyers-ask-after-inspection",
+    "meta_description": "The home repairs buyers ask for after inspection, which ones to fix before listing, and which to refuse. Tactical advice from recent sellers and brokers.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/6566810/pexels-photo-6566810.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "homeinspector.org",
+      "remodeling.hw.net"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The Bank of Canada's June 2024 Rate Cut Didn't Fix Your Listing",
+    "slug": "bank-of-canada-2024-rate-cut-sellers",
+    "meta_description": "The Bank of Canada cut rates on June 5, 2024, and sellers expected a rush. Here's what actually happened to listings, buyers, and pricing that year.",
+    "date": "December 18, 2024",
+    "date_iso": "2024-12-18",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/17160711/pexels-photo-17160711.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bankofcanada.ca",
+      "canada.ca"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
