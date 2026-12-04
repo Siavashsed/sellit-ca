@@ -500,5 +500,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Price Above Asking and Still Close in Nine Days",
+    "slug": "price-above-asking-close-fast",
+    "meta_description": "Pricing a home above asking can still close fast if you control three things: appraisal gap, showing window, and offer terms. Here's the playbook.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/7578860/pexels-photo-7578860.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "crea.ca",
+      "bankofcanada.ca"
+    ],
+    "posted_iso": "2026-12-03",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
