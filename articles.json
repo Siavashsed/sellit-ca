@@ -533,5 +533,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "HouseSigma Comps Hide the Deal Behind the Sold Price",
+    "slug": "housesigma-comps-hide-sold-price",
+    "meta_description": "HouseSigma sold prices leave out concessions, relists and condition. Here's how to read comps before you price your Canadian home.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/7641919/pexels-photo-7641919.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "competitionbureau.gc.ca",
+      "crea.ca",
+      "canada.ca"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
