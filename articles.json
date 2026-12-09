@@ -602,5 +602,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Off-Market Deals: How Everyday Sellers Find Buyers Before Listing",
+    "slug": "off-market-pre-list-buyers-sellers",
+    "meta_description": "Off-market deals aren't just for investors. Here's how regular sellers find pre-list buyers, what it costs you, and where it quietly backfires.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/7641828/pexels-photo-7641828.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nar.realtor",
+      "consumerfinance.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Zillow Offers Wants Your House in 2019, and the Fee Stings",
+    "slug": "zillow-offers-ibuyer-fee-2019",
+    "meta_description": "Zillow Offers and other iBuyers spread across US cities in 2019. Here's what the instant-offer fee really costs a seller, and when it's worth paying.",
+    "date": "September 01, 2019",
+    "date_iso": "2019-09-01",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/7578905/pexels-photo-7578905.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nar.realtor",
+      "zillow.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
