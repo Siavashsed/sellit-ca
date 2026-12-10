@@ -637,5 +637,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "FSBO Playbook: Sell Your House Without an Agent in Nine Moves",
+    "slug": "fsbo-playbook-selling-without-agent",
+    "meta_description": "A step-by-step FSBO playbook from sellers who've done it: pricing, photos, showings, offers and closing, plus where selling without an agent goes wrong.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/32011837/pexels-photo-32011837.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nar.realtor"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
