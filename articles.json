@@ -670,5 +670,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Spring Isn't Your Best Listing Window. Your Neighborhood's Inventory Is",
+    "slug": "market-timing-list-now-or-spring",
+    "meta_description": "Market timing for sellers: when to list this season versus next. Why local inventory beats the calendar, and the numbers to check before you decide.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/8963083/pexels-photo-8963083.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "zillow.com",
+      "nar.realtor",
+      "freddiemac.com"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
