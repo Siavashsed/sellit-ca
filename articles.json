@@ -688,5 +688,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Asking Price Is Wrong, and Your Comps Prove It",
+    "slug": "why-your-asking-price-is-wrong",
+    "meta_description": "Most sellers price off hope, not sold data. Here's the per-square-foot math we use to set an asking price that actually draws offers.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/7937733/pexels-photo-7937733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cmhc-schl.gc.ca",
+      "bankofcanada.ca",
+      "crea.ca"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
