@@ -723,5 +723,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Sellers Get Sued for Silence, Not for What They Said",
+    "slug": "seller-disclosure-must-say-must-not",
+    "meta_description": "Home seller disclosure rules, plainly: what you must reveal, what you can't say, and how a painted-over leak turns into a lawsuit.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/7651953/pexels-photo-7651953.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "epa.gov",
+      "hud.gov",
+      "leginfo.legislature.ca.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Blind Bidding in 2021 Made Sellers Rich and Buyers Furious",
+    "slug": "blind-bidding-2021-canada-sellers",
+    "meta_description": "How blind bidding took over Canadian listings in 2021, why buyers revolted, and what sellers should do with the lesson now.",
+    "date": "December 28, 2021",
+    "date_iso": "2021-12-28",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/7937759/pexels-photo-7937759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "crea.ca",
+      "canada.ca"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
