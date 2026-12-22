@@ -776,5 +776,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Buyer Sent 23 Repair Requests. Pay for About Four.",
+    "slug": "inspection-repair-requests-fix-credit-refuse",
+    "meta_description": "Inspection repair requests after an offer: what to fix, when to credit, and which demands a home seller should flatly refuse.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/8482546/pexels-photo-8482546.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "canada.ca",
+      "bcfsa.ca"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
