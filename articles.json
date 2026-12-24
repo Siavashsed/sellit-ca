@@ -793,5 +793,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Multiple Offers? That $23,000 Lead Can Shrink to $10,900",
+    "slug": "multiple-offers-net-risk-certainty",
+    "meta_description": "Got multiple offers on your home? Compare net proceeds, risk and certainty before you sign. Here's the math we'd run at the kitchen table.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/6963888/pexels-photo-6963888.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "osfi-bsif.gc.ca",
+      "bcfsa.ca",
+      "reco.on.ca"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "June 1 Stress Test Takes a 4% Bite Out of Buyers",
+    "slug": "2021-mortgage-stress-test-sellers",
+    "meta_description": "Canada's 2021 mortgage stress test rises to 5.25% on June 1. What sellers should do about pricing, offers and financing risk.",
+    "date": "January 27, 2021",
+    "date_iso": "2021-01-27",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/8482524/pexels-photo-8482524.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "osfi-bsif.gc.ca",
+      "canada.ca",
+      "crea.ca",
+      "bankofcanada.ca"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
