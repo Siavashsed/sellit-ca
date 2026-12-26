@@ -831,5 +831,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Sell Firm First, or Risk Paying for Two Houses",
+    "slug": "buy-sell-without-two-mortgages",
+    "meta_description": "Selling and buying at the same time without carrying two mortgages: sell firm first, line up closings, and price your bridge loan early.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/8730053/pexels-photo-8730053.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bankofcanada.ca",
+      "canada.ca",
+      "osfi-bsif.gc.ca"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
