@@ -867,5 +867,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Sell Firm First, Unless You Can Survive Two Mortgage Payments",
+    "slug": "buy-first-or-sell-first",
+    "meta_description": "Buy first or sell first? For most owners, sell firm, then buy with a long closing. Here's the math, the bridge loan catch and a backup plan.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/7415117/pexels-photo-7415117.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bankofcanada.ca",
+      "osfi-bsif.gc.ca",
+      "canada.ca"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
