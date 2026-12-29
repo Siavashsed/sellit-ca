@@ -885,5 +885,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Buyer Wants 19 Repairs. Fix Two and Price the Rest",
+    "slug": "repair-requests-after-inspection-seller-playbook",
+    "meta_description": "Repair requests after inspection: what sellers should fix, what to credit, and what to refuse without losing the deal or overpaying.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/30535158/pexels-photo-30535158.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "redfin.com",
+      "esasafe.com",
+      "canada.ca"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
