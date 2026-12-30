@@ -903,5 +903,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Tenant Can't Block the Sale. They Can Still Sink It.",
+    "slug": "selling-house-with-tenants-showing-rules",
+    "meta_description": "Selling a house with tenants in Canada: 24-hour showing notice, N12 timelines, and how to keep buyers from walking. Tactics that work.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/23224987/pexels-photo-23224987.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ontario.ca",
+      "www2.gov.bc.ca",
+      "tribunalsontario.ca",
+      "ombudsman.on.ca",
+      "www150.statcan.gc.ca"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
