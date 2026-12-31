@@ -923,5 +923,46 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Expired Listing? Relist It Unchanged and You'll Lose Twice",
+    "slug": "relisting-expired-listing-what-to-change",
+    "meta_description": "Relisting an expired listing? Change the price, photos, showing access and agreement terms before you go back on the market.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/5023437/pexels-photo-5023437.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "trreb.ca",
+      "stats.crea.ca",
+      "nar.realtor",
+      "reco.on.ca",
+      "bankofcanada.ca",
+      "osfi-bsif.gc.ca"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Ontario Sellers Can Now Show Rival Offers. Most Shouldn't Rush.",
+    "slug": "ontario-open-offer-process-tresa-2023",
+    "meta_description": "Ontario's open offer process arrived with TRESA on December 1, 2023. What sellers can disclose, what stays private, and when to keep offers sealed.",
+    "date": "August 24, 2023",
+    "date_iso": "2023-08-24",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/36729964/pexels-photo-36729964.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ontario.ca",
+      "reco.on.ca",
+      "bankofcanada.ca",
+      "crea.ca"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
