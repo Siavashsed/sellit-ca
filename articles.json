@@ -981,5 +981,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Want Over Asking and a Fast Close? Stop Padding the Price",
+    "slug": "price-home-above-asking-close-fast",
+    "meta_description": "How to price a home above asking and still close fast: list just under solid comps, set an offer date, and vet the financing before you sign.",
+    "date": "January 02, 2027",
+    "date_iso": "2027-01-02",
+    "author": "Sellit.ca",
+    "image": "https://images.pexels.com/photos/11251675/pexels-photo-11251675.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "pubsonline.informs.org",
+      "reco.on.ca",
+      "crea.ca"
+    ],
+    "posted_iso": "2027-01-02",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
